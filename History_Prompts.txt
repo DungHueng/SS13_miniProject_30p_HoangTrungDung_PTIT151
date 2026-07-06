@@ -1,0 +1,125 @@
+Session 13: Mini_Project tổng hợp
+
+Prompt 1
+
+Bạn là một IT Consultant, Business Analyst và System Analyst có nhiều năm kinh nghiệm trong việc phân tích và thiết kế hệ thống phần mềm.
+
+Hãy hỗ trợ tôi xây dựng một tài liệu Đặc tả Yêu cầu Phần mềm (Software Requirements Specification - SRS) hoàn chỉnh cho Hệ thống Quản lý Khách sạn & Khu nghỉ dưỡng (Hotel & Resort Management System).
+
+Yêu cầu:
+- Thực hiện theo từng bước, không tạo toàn bộ tài liệu trong một lần.
+- Trình bày theo phong cách chuyên nghiệp, phù hợp với tài liệu phân tích và thiết kế hệ thống.
+
+----------------------------------------------------
+
+Prompt 2
+
+Hãy xây dựng phần Giới thiệu của tài liệu SRS, bao gồm:
+
+- Bối cảnh dự án
+- Mục tiêu hệ thống
+- Phạm vi dự án
+- Các bên liên quan (Stakeholders)
+- Đối tượng sử dụng hệ thống
+
+Trình bày bằng tiếng Việt.
+
+----------------------------------------------------
+
+Prompt 3
+
+Phân tích yêu cầu nghiệp vụ của hệ thống và xác định:
+
+- Các tác nhân (Actors)
+- Các yêu cầu chức năng, được chia theo từng phân hệ
+- Các yêu cầu phi chức năng
+
+Trình bày dưới dạng bảng và sử dụng tiếng Việt.
+
+----------------------------------------------------
+
+Prompt 4
+
+Dựa trên các tác nhân đã xác định, hãy xây dựng User Stories và Use Case Specification cho từng tác nhân.
+
+Sau đó tạo sơ đồ Use Case bằng Mermaid và giải thích sơ đồ bằng tiếng Việt.
+
+----------------------------------------------------
+
+Prompt 5
+
+Rà soát lại sơ đồ Use Case.
+
+Kiểm tra xem còn thiếu tác nhân, chức năng hoặc mối quan hệ nào không.
+
+Nếu có, hãy bổ sung và cập nhật lại sơ đồ Use Case, đồng thời giải thích những thay đổi đã thực hiện.
+
+----------------------------------------------------
+
+Prompt 6
+
+Phân tích các thực thể trong hệ thống.
+
+Xác định các Entity, thuộc tính và mối quan hệ giữa chúng.
+
+Sau đó tạo sơ đồ ERD bằng Mermaid theo chuẩn chuẩn hóa cơ sở dữ liệu đến tối thiểu 3NF.
+
+Giải thích sơ đồ bằng tiếng Việt.
+
+----------------------------------------------------
+
+Prompt 7
+
+Kiểm tra lại sơ đồ ERD.
+
+Xác định các thuộc tính, bảng hoặc mối quan hệ còn thiếu hoặc chưa hợp lý.
+
+Sau đó cập nhật lại sơ đồ ERD và giải thích lý do của các thay đổi.
+
+----------------------------------------------------
+
+Prompt 8
+
+Thiết kế cơ sở dữ liệu cho hệ thống.
+
+Đối với mỗi bảng hãy trình bày:
+
+- Tên bảng
+- Các cột dữ liệu
+- Kiểu dữ liệu
+- Khóa chính
+- Khóa ngoại
+- Mô tả
+
+Trình bày bằng tiếng Việt.
+
+----------------------------------------------------
+
+Prompt 9
+
+Đề xuất một Tech Stack phù hợp cho Hệ thống Quản lý Khách sạn & Khu nghỉ dưỡng.
+
+Bao gồm:
+
+- Frontend
+- Backend
+- Cơ sở dữ liệu
+- Xác thực
+- Cloud
+- Cache
+- Công cụ giám sát
+
+Giải thích lý do lựa chọn từng công nghệ.
+
+----------------------------------------------------
+
+Prompt 10
+
+Kiểm tra toàn bộ tài liệu Đặc tả Yêu cầu Phần mềm (SRS).
+
+Đánh giá:
+- Các yêu cầu còn thiếu
+- Các điểm chưa hợp lý trong nghiệp vụ
+- Những phần cần bổ sung hoặc chỉnh sửa
+
+Sau đó hoàn thiện và tạo lại tài liệu SRS đầy đủ bằng tiếng Việt với định dạng chuyên nghiệp, sẵn sàng để xuất ra Word hoặc PDF.
